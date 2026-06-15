@@ -1,0 +1,30 @@
+[0m22:53:43.498098 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BFCC1322D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BFCBF91850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BFCC1DC810>]}
+
+
+============================== 22:53:43.509114 | 38c12de7-c9ea-4a0d-8150-6502fe9b9d16 ==============================
+[0m22:53:43.509114 [info ] [MainThread]: Running with dbt=1.11.11
+[0m22:53:43.512062 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init chinook_dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m22:53:43.582397 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\user\.dbt
+[0m22:53:43.588161 [debug] [MainThread]: Starter project path: C:\Users\user\anaconda3\envs\dbt-env\Lib\site-packages\dbt\include\starter_project
+[0m22:53:43.653775 [info ] [MainThread]: 
+Your new dbt project "chinook_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:53:43.655774 [info ] [MainThread]: Setting up your profile.
+[0m22:54:13.690598 [info ] [MainThread]: Profile chinook_dbt written to C:\Users\user\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m22:54:13.692599 [debug] [MainThread]: Command `dbt init` succeeded at 22:54:13.692599 after 30.37 seconds
+[0m22:54:13.693598 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BFCC1DBD10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BFCC1DBE90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BFCABCEB90>]}
+[0m22:54:13.694599 [debug] [MainThread]: Flushing usage events
+[0m22:54:14.150135 [debug] [MainThread]: An error was encountered while trying to flush usage events
