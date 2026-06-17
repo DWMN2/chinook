@@ -1,11 +1,12 @@
 with source as (
         select * from {{ source('raw', 'album') }}
-  ),
+        ),
+
   renamed as (
-      select
+      select *
           
 
       from source
   )
-  select * from renamed
-    
+
+select * from renamed
